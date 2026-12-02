@@ -21,23 +21,9 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="brand">
-        <!-- Placeholder 3D-styled Golden Chess Piece Emblem (WIP) -->
-        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="goldGrad" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#f6e27a" />
-              <stop offset="45%" stop-color="#d4af37" />
-              <stop offset="100%" stop-color="#8a6d1b" />
-            </linearGradient>
-          </defs>
-          <path d="M32 6L36 14H28L32 6Z" fill="url(#goldGrad)" />
-          <path d="M24 16H40L37 24H27L24 16Z" fill="url(#goldGrad)" />
-          <path d="M26 26H38L42 46H22L26 26Z" fill="url(#goldGrad)" />
-          <rect x="18" y="48" width="28" height="5" rx="1.5" fill="url(#goldGrad)" />
-          <rect x="14" y="54" width="36" height="5" rx="2" fill="url(#goldGrad)" />
-        </svg>
-        <span class="brand-name">CHECKTEAM</span>
+      <a href="#" class="brand" aria-label="Checkteam">
+        <span class="brand-emblem-mask" aria-hidden="true"></span>
+        <img src="assets/checkteam/checkteam-wordmark.png" alt="Checkteam" class="brand-wordmark" />
       </a>
       <nav class="nav-links">
         <a href="#about">About</a>
@@ -51,7 +37,10 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-inner">
-        <h1>CHECKTEAM</h1>
+        <h1 class="hero-brand">
+          <span class="hero-emblem-mask" aria-hidden="true"></span>
+          <img src="assets/checkteam/checkteam-wordmark.png" alt="Checkteam" class="hero-wordmark" />
+        </h1>
         <p class="hero-sub">
           Building tools and teams for amateur League.
         </p>

@@ -69,16 +69,50 @@ body {
   color: var(--text-white);
 }
 
-.brand-emblem {
+.brand-emblem-mask,
+.hero-emblem-mask {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+  -webkit-mask-image: url("assets/checkteam/checkteam-emblem.png");
+  mask-image: url("assets/checkteam/checkteam-emblem.png");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  flex-shrink: 0;
+}
+
+.brand-emblem-mask {
   width: 30px;
   height: 30px;
 }
 
-.brand-name {
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: 0.12em;
+.brand-wordmark {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+
+.hero-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-emblem-mask {
+  width: clamp(44px, 7vw, 64px);
+  height: clamp(44px, 7vw, 64px);
+}
+
+.hero-wordmark {
+  height: clamp(32px, 5.5vw, 48px);
+  width: auto;
+  max-width: 75vw;
+  display: block;
 }
 
 .nav-links {
