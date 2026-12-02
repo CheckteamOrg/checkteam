@@ -89,10 +89,24 @@ body {
   height: 30px;
 }
 
-.brand-wordmark {
+.brand-wordmark-mask,
+.hero-wordmark-mask {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+  -webkit-mask-image: url("assets/checkteam/checkteam-wordmark.png");
+  mask-image: url("assets/checkteam/checkteam-wordmark.png");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  flex-shrink: 0;
+}
+
+.brand-wordmark-mask {
   height: 20px;
-  width: auto;
-  display: block;
+  width: 82px;
 }
 
 .hero-brand {
@@ -108,11 +122,9 @@ body {
   height: clamp(44px, 7vw, 64px);
 }
 
-.hero-wordmark {
+.hero-wordmark-mask {
   height: clamp(32px, 5.5vw, 48px);
-  width: auto;
-  max-width: 75vw;
-  display: block;
+  width: clamp(132px, 22vw, 198px);
 }
 
 .nav-links {
