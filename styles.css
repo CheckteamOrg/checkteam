@@ -118,13 +118,13 @@ body {
 }
 
 .hero-emblem-mask {
-  width: clamp(56px, 8.5vw, 80px);
-  height: clamp(56px, 8.5vw, 80px);
+  width: clamp(72px, 11vw, 104px);
+  height: clamp(72px, 11vw, 104px);
 }
 
 .hero-wordmark-mask {
-  height: clamp(42px, 6.5vw, 60px);
-  width: clamp(173px, 27vw, 248px);
+  height: clamp(54px, 8.5vw, 78px);
+  width: clamp(223px, 35vw, 322px);
 }
 
 .nav-links {
