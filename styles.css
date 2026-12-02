@@ -251,9 +251,10 @@ body {
 }
 
 .section-header h2 {
-  font-family: "Cinzel", serif;
-  font-size: 1.8rem;
-  letter-spacing: 0.06em;
+  font-family: "PT Serif", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.85rem;
+  letter-spacing: 0.02em;
 }
 
 .grid-2 {
