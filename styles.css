@@ -89,11 +89,10 @@ body {
   height: 30px;
 }
 
-.brand-name {
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: 0.12em;
+.brand-wordmark {
+  height: 20px;
+  width: auto;
+  display: block;
 }
 
 .hero-brand {
