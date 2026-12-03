@@ -5,9 +5,9 @@
   --border-stone: #2c2c32;
   --text-white: #f5f5f3;
   --text-muted: #a8a8b0;
-  --gold-light: #f6e27a;
-  --gold: #d4af37;
-  --gold-dark: #9c7a1c;
+  --gold-light: #f5e6a8;
+  --gold: #c8a852;
+  --gold-dark: #7d6324;
 }
 
 *,
@@ -125,14 +125,18 @@ body {
   margin-bottom: 1.25rem;
 }
 
-.hero-emblem-mask {
+.hero-emblem {
   width: clamp(72px, 11vw, 104px);
   height: clamp(72px, 11vw, 104px);
+  object-fit: contain;
+  display: block;
 }
 
-.hero-wordmark-mask {
+.hero-wordmark {
   height: clamp(54px, 8.5vw, 78px);
-  width: clamp(223px, 35vw, 322px);
+  width: auto;
+  max-width: 72vw;
+  display: block;
 }
 
 .nav-links {
