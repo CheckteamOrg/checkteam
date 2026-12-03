@@ -126,14 +126,14 @@ body {
 }
 
 .hero-emblem {
-  width: clamp(72px, 11vw, 104px);
-  height: clamp(72px, 11vw, 104px);
+  width: clamp(80px, 14vw, 156px);
+  height: clamp(80px, 14vw, 156px);
   object-fit: contain;
   display: block;
 }
 
 .hero-wordmark {
-  height: clamp(54px, 8.5vw, 78px);
+  height: clamp(58px, 10vw, 118px);
   width: auto;
   max-width: 72vw;
   display: block;
